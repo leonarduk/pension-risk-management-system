@@ -48,14 +48,14 @@
                <dependency>
                        <groupId>io.opentelemetry</groupId>
                        <artifactId>opentelemetry-api</artifactId>
-                       <version>1.62.0</version>
+                       <version>1.67.0</version>
                </dependency>
 
                <!-- https://mvnrepository.com/artifact/com.google.guava/guava -->
                <dependency>
                        <groupId>com.google.guava</groupId>
                        <artifactId>guava</artifactId>
-                       <version>33.4.8-jre</version>
+                       <version>33.7.2-jre</version>
                </dependency>
 
                <!-- https://mvnrepository.com/artifact/com.fasterxml.jackson.core/jackson-databind -->
